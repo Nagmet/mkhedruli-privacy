@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мхедрули: конфиденциальность</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@500;700&family=Noto+Sans+Georgian:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: calm, formal, short legal note
+IDEA: a page from a Georgian school copybook - the letter on a ruled line
+PICTURE: large Mkhedruli letter "მ" sitting on copybook guide lines
+COLOUR and TYPE: white / deep wine #7d1f2c / soft rule grey; Noto Serif Georgian titles, Inter + Noto Sans Georgian body
+LAYOUT: one column memo, language switch on top, picture beside the title
+*/
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16100f);--ink:light-dark(#1c1718,#f1eae8);--mute:light-dark(#6c6264,#b3a8a6);--wine:light-dark(#7d1f2c,#e0808c);--rule:light-dark(#e6dfdd,#33292a);--soft:light-dark(#f7f1ef,#211918)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,"Noto Sans Georgian",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,56px) max(5vw,18px) 64px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--rule);border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav a[aria-current=true]{background:var(--wine);border-color:var(--wine);color:var(--bg)}
+nav a:focus-visible{outline:3px solid var(--wine);outline-offset:2px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:28px;align-items:center;padding-bottom:28px;border-bottom:1px solid var(--rule)}
+h1{font-family:"Noto Serif Georgian",Georgia,serif;font-size:clamp(32px,5vw,46px);line-height:1.08;margin:0 0 10px;text-wrap:balance;font-weight:700}
+.date{color:var(--mute);font-size:14px;margin:0}
+.lead{margin:28px 0 8px;padding:20px 22px;background:var(--soft);border-radius:14px;font-size:19px;line-height:1.45;font-weight:600;color:var(--wine)}
+h2{font-family:"Noto Serif Georgian",Georgia,serif;font-size:20px;margin:30px 0 6px;font-weight:700}
+p{margin:0 0 10px;max-width:68ch}
+.fig{width:150px;height:150px}
+.fig svg{width:100%;height:100%}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);color:var(--mute);font-size:14px}
+section[hidden]{display:none}
+@media(max-width:600px){.head{grid-template-columns:1fr}.fig{width:110px;height:110px;order:-1}}
+@media(prefers-reduced-motion:no-preference){section{animation:in .35s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Language">
+<a href="#ru" data-l="ru">Русский</a>
+<a href="#en" data-l="en">English</a>
+<a href="#ka" data-l="ka">ქართული</a>
+</nav>
+
+<section id="s-ru" lang="ru">
+<div class="head"><div><h1>Политика конфиденциальности приложения «Мхедрули»</h1><p class="date">Последнее обновление: 20 ноября 2026 г.</p></div><div class="fig"></div></div>
+<p class="lead">Приложение «Мхедрули» не собирает никаких данных.</p>
+<h2>Что это значит</h2>
+<p>Приложение работает полностью офлайн и ничего не отправляет ни разработчику, ни третьим лицам. Регистрация и аккаунт не нужны. В приложении нет рекламы, аналитики, отслеживания и сторонних SDK.</p>
+<h2>Что хранится на устройстве</h2>
+<p>Ваш прогресс в обучении и настройки (например, цель на день и избранные слова) хранятся только на вашем iPhone. Они никуда не передаются. Если у вас включена резервная копия iCloud, эти данные могут попасть в нее по правилам Apple и вашим настройкам.</p>
+<h2>Напоминания</h2>
+<p>Напоминания о занятиях - это локальные уведомления, которые создаются на самом устройстве. Включать их не обязательно, а отключить можно в любой момент в настройках iPhone.</p>
+<h2>Как удалить данные</h2>
+<p>Воспользуйтесь сбросом прогресса во вкладке «Профиль» или удалите приложение - все его данные будут стерты с устройства.</p>
+<h2>Дети</h2>
+<p>Так как приложение не собирает данные, им могут безопасно пользоваться люди любого возраста, включая детей.</p>
+<h2>Изменения</h2>
+<p>Если политика изменится, новая версия будет опубликована на этой странице с новой датой обновления.</p>
+<footer>Разработчик: Нагмет Марданов (Nagmet Mardanov)</footer>
+</section>
+
+<section id="s-en" lang="en" hidden>
+<div class="head"><div><h1>Privacy Policy for the Mkhedruli app</h1><p class="date">Last updated: November 20, 2026</p></div><div class="fig"></div></div>
+<p class="lead">The Mkhedruli app does not collect any data.</p>
+<h2>What this means</h2>
+<p>The app works fully offline and sends nothing to the developer or to any third party. No sign-up or account is required. The app contains no ads, analytics, tracking or third-party SDKs.</p>
+<h2>What is stored on your device</h2>
+<p>Your learning progress and settings (such as your daily goal and favorite words) are stored only on your iPhone and are never transferred anywhere. If iCloud Backup is turned on, this data may be included in your backup according to Apple's rules and your settings.</p>
+<h2>Reminders</h2>
+<p>Study reminders are local notifications created on the device itself. They are optional and can be turned off at any time in iPhone Settings.</p>
+<h2>How to delete your data</h2>
+<p>Use the progress reset in the Profile tab, or delete the app - all of its data will be erased from the device.</p>
+<h2>Children</h2>
+<p>Because the app collects no data, it is safe for people of all ages, including children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new update date.</p>
+<footer>Developer: Nagmet Mardanov</footer>
+</section>
+
+<section id="s-ka" lang="ka" hidden>
+<div class="head"><div><h1>აპლიკაცია „მხედრულის" კონფიდენციალურობის პოლიტიკა</h1><p class="date">ბოლო განახლება: 2026 წლის 20 ნოემბერი</p></div><div class="fig"></div></div>
+<p class="lead">აპლიკაცია „მხედრული" არ აგროვებს არანაირ მონაცემებს.</p>
+<h2>რას ნიშნავს ეს</h2>
+<p>აპლიკაცია მთლიანად ინტერნეტის გარეშე მუშაობს და არაფერს უგზავნის არც დეველოპერს, არც მესამე მხარეს. რეგისტრაცია და ანგარიში საჭირო არ არის. აპლიკაციაში არ არის რეკლამა, ანალიტიკა, თვალთვალი ან მესამე მხარის SDK.</p>
+<h2>რა ინახება მოწყობილობაზე</h2>
+<p>თქვენი სწავლის პროგრესი და პარამეტრები (მაგალითად, დღიური მიზანი და რჩეული სიტყვები) ინახება მხოლოდ თქვენს iPhone-ზე და არსად გადაიცემა. თუ iCloud-ის სარეზერვო ასლი ჩართულია, ეს მონაცემები შეიძლება მასში მოხვდეს Apple-ის წესებისა და თქვენი პარამეტრების შესაბამისად.</p>
+<h2>შეხსენებები</h2>
+<p>მეცადინეობის შეხსენებები ლოკალური შეტყობინებებია, რომლებიც თავად მოწყობილობაზე იქმნება. მათი ჩართვა სავალდებულო არ არის და ნებისმიერ დროს შეგიძლიათ გამორთოთ iPhone-ის პარამეტრებში.</p>
+<h2>როგორ წავშალოთ მონაცემები</h2>
+<p>გამოიყენეთ პროგრესის განულება „პროფილის" ჩანართში ან წაშალეთ აპლიკაცია - მისი ყველა მონაცემი მოწყობილობიდან წაიშლება.</p>
+<h2>ბავშვები</h2>
+<p>ვინაიდან აპლიკაცია მონაცემებს არ აგროვებს, მისი გამოყენება უსაფრთხოა ნებისმიერი ასაკის ადამიანისთვის, მათ შორის ბავშვებისთვის.</p>
+<h2>ცვლილებები</h2>
+<p>პოლიტიკის შეცვლის შემთხვევაში ახალი ვერსია ამავე გვერდზე გამოქვეყნდება განახლების ახალი თარიღით.</p>
+<footer>დეველოპერი: ნაგმეთ მარდანოვი (Nagmet Mardanov)</footer>
+</section>
+</div>
+
+<script>
+{
+const pic='<svg viewBox="0 0 150 150" aria-hidden="true"><rect x="4" y="4" width="142" height="142" rx="22" fill="var(--soft)"/><g stroke="var(--rule)" stroke-width="2"><line x1="16" y1="46" x2="134" y2="46"/><line x1="16" y1="104" x2="134" y2="104"/></g><line x1="16" y1="75" x2="134" y2="75" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="4 5"/><text x="75" y="104" text-anchor="middle" font-family="Noto Serif Georgian, Georgia, serif" font-size="92" font-weight="700" fill="var(--wine)">მ</text></svg>';
+document.querySelectorAll('.fig').forEach(f=>f.innerHTML=pic);
+const langs=['ru','en','ka'];
+function show(){
+  let l=(location.hash||'').slice(1);
+  if(!langs.includes(l)){const n=(navigator.language||'ru').slice(0,2);l=langs.includes(n)?n:'ru'}
+  langs.forEach(x=>{document.getElementById('s-'+x).hidden=x!==l});
+  document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.dataset.l===l?'true':'false'));
+  document.documentElement.lang=l;
+}
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
