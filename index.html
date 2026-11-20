@@ -31,6 +31,20 @@ h2{font-family:"Noto Serif Georgian",Georgia,serif;font-size:20px;margin:30px 0 
 p{margin:0 0 10px;max-width:68ch}
 .fig{width:150px;height:150px}
 .fig svg{width:100%;height:100%}
+.contact{margin-top:34px;padding:22px;border:1px solid var(--rule);border-radius:16px;background:var(--soft)}
+.contact h2{margin-top:0}
+.contact form{display:grid;gap:12px;margin-top:14px}
+.contact label{display:grid;gap:5px;font-weight:600;font-size:15px}
+.contact input,.contact textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+.contact textarea{min-height:130px;resize:vertical}
+.contact input:focus-visible,.contact textarea:focus-visible,.contact button:focus-visible{outline:3px solid var(--wine);outline-offset:1px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.contact button{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--wine);font:inherit;font-weight:600;cursor:pointer}
+.send{background:var(--wine);color:var(--bg)}
+.copy{background:transparent;color:var(--wine)}
+.mail{font-weight:600;color:var(--wine);overflow-wrap:anywhere}
+.note{font-size:14px;color:var(--mute);margin:0}
+.err{color:var(--wine);font-size:14px;margin:0;min-height:1.2em}
 footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);color:var(--mute);font-size:14px}
 section[hidden]{display:none}
 @media(max-width:600px){.head{grid-template-columns:1fr}.fig{width:110px;height:110px;order:-1}}
@@ -60,7 +74,21 @@ section[hidden]{display:none}
 <p>Так как приложение не собирает данные, им могут безопасно пользоваться люди любого возраста, включая детей.</p>
 <h2>Изменения</h2>
 <p>Если политика изменится, новая версия будет опубликована на этой странице с новой датой обновления.</p>
-<footer>Разработчик: Нагмет Марданов (Nagmet Mardanov)</footer>
+<div class="contact" id="contact-ru">
+<h2>Написать разработчику</h2>
+<p>Есть вопрос или предложение? Заполните форму - откроется ваша почта с готовым письмом.</p>
+<form class="cf" data-empty="Напишите сообщение." data-def="Вопрос о приложении «Мхедрули»" novalidate>
+<label>Ваше имя<input name="name" id="name-ru" autocomplete="name"></label>
+<label>Тема<input name="subject" id="subject-ru" placeholder="Вопрос о приложении «Мхедрули»"></label>
+<label>Сообщение<textarea name="message" id="message-ru" required></textarea></label>
+<p class="err" aria-live="polite"></p>
+<div class="row"><button type="submit" class="send">Открыть письмо</button></div>
+</form>
+<p style="margin-top:16px">Или напишите напрямую: <span class="mail">mardanovi.apps@icloud.com</span></p>
+<div class="row"><button type="button" class="copy" data-done="Скопировано">Скопировать адрес</button></div>
+<p class="note" style="margin-top:10px">Письмо уходит из вашего почтового приложения. Ваш адрес видим только мы, он нигде не сохраняется.</p>
+</div>
+<footer>Разработчик: Нагмет Марданов (Nagmet Mardanov) · mardanovi.apps@icloud.com</footer>
 </section>
 
 <section id="s-en" lang="en" hidden>
@@ -78,7 +106,21 @@ section[hidden]{display:none}
 <p>Because the app collects no data, it is safe for people of all ages, including children.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published on this page with a new update date.</p>
-<footer>Developer: Nagmet Mardanov</footer>
+<div class="contact" id="contact-en">
+<h2>Contact the developer</h2>
+<p>Have a question or a suggestion? Fill in the form and your mail app will open with a ready message.</p>
+<form class="cf" data-empty="Please write a message." data-def="Question about the Mkhedruli app" novalidate>
+<label>Your name<input name="name" id="name-en" autocomplete="name"></label>
+<label>Subject<input name="subject" id="subject-en" placeholder="Question about the Mkhedruli app"></label>
+<label>Message<textarea name="message" id="message-en" required></textarea></label>
+<p class="err" aria-live="polite"></p>
+<div class="row"><button type="submit" class="send">Open email</button></div>
+</form>
+<p style="margin-top:16px">Or write directly: <span class="mail">mardanovi.apps@icloud.com</span></p>
+<div class="row"><button type="button" class="copy" data-done="Copied">Copy address</button></div>
+<p class="note" style="margin-top:10px">The email is sent from your own mail app. Only we see your address, and it is not stored anywhere.</p>
+</div>
+<footer>Developer: Nagmet Mardanov · mardanovi.apps@icloud.com</footer>
 </section>
 
 <section id="s-ka" lang="ka" hidden>
@@ -96,7 +138,21 @@ section[hidden]{display:none}
 <p>ვინაიდან აპლიკაცია მონაცემებს არ აგროვებს, მისი გამოყენება უსაფრთხოა ნებისმიერი ასაკის ადამიანისთვის, მათ შორის ბავშვებისთვის.</p>
 <h2>ცვლილებები</h2>
 <p>პოლიტიკის შეცვლის შემთხვევაში ახალი ვერსია ამავე გვერდზე გამოქვეყნდება განახლების ახალი თარიღით.</p>
-<footer>დეველოპერი: ნაგმეთ მარდანოვი (Nagmet Mardanov)</footer>
+<div class="contact" id="contact-ka">
+<h2>მიწერეთ დეველოპერს</h2>
+<p>გაქვთ შეკითხვა ან შემოთავაზება? შეავსეთ ფორმა - გაიხსნება თქვენი ფოსტა მზა წერილით.</p>
+<form class="cf" data-empty="გთხოვთ, დაწერეთ შეტყობინება." data-def="შეკითხვა აპლიკაცია „მხედრულის" შესახებ" novalidate>
+<label>თქვენი სახელი<input name="name" id="name-ka" autocomplete="name"></label>
+<label>თემა<input name="subject" id="subject-ka" placeholder="შეკითხვა აპლიკაცია „მხედრულის" შესახებ"></label>
+<label>შეტყობინება<textarea name="message" id="message-ka" required></textarea></label>
+<p class="err" aria-live="polite"></p>
+<div class="row"><button type="submit" class="send">წერილის გახსნა</button></div>
+</form>
+<p style="margin-top:16px">ან მოგვწერეთ პირდაპირ: <span class="mail">mardanovi.apps@icloud.com</span></p>
+<div class="row"><button type="button" class="copy" data-done="დაკოპირდა">მისამართის კოპირება</button></div>
+<p class="note" style="margin-top:10px">წერილი იგზავნება თქვენი საფოსტო აპლიკაციიდან. თქვენს მისამართს მხოლოდ ჩვენ ვხედავთ და ის არსად ინახება.</p>
+</div>
+<footer>დეველოპერი: ნაგმეთ მარდანოვი (Nagmet Mardanov) · mardanovi.apps@icloud.com</footer>
 </section>
 </div>
 
@@ -112,6 +168,19 @@ function show(){
   document.querySelectorAll('nav a').forEach(a=>a.setAttribute('aria-current',a.dataset.l===l?'true':'false'));
   document.documentElement.lang=l;
 }
+const MAIL='mardanovi.apps@icloud.com';
+document.querySelectorAll('.cf').forEach(f=>f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=f.elements.name.value.trim(),sub=f.elements.subject.value.trim()||f.dataset.def,m=f.elements.message.value.trim(),err=f.querySelector('.err');
+  if(!m){err.textContent=f.dataset.empty;f.elements.message.focus();return}
+  err.textContent='';
+  const body=m+(n?'\n\n- '+n:'');
+  location.href='mailto:'+MAIL+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);
+}));
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const old=b.textContent;
+  try{await navigator.clipboard.writeText(MAIL);b.textContent=b.dataset.done;setTimeout(()=>b.textContent=old,1800)}catch(_){}
+}));
 addEventListener('hashchange',show);show();
 }
 </script>
